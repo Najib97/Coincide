@@ -3,11 +3,22 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Coincide — Saat niat dan duit sejalan · catatan keuangan dari HP</title>
-<meta name="description" content="Coincide (sebelumnya Dompetku): aplikasi catatan keuangan (PWA) untuk pemasukan, pengeluaran, tabungan, budget, saldo rekening, dan split bill dari foto struk. Pasang dari browser, tanpa Play Store." />
+<title>Coincide (dulu Dompetku) · Aplikasi Catatan Keuangan di HP</title>
+<meta name="description" content="Coincide, dulu bernama Dompetku: aplikasi catatan keuangan pribadi di HP. Catat pemasukan, pengeluaran, budget, tabungan & split bill. Gratis 30 hari, tanpa Play Store." />
 <meta property="og:title" content="Coincide — Saat niat dan duit sejalan, setiap langkah keuangan jadi satu tujuan" />
 <meta property="og:description" content="Gajian baru seminggu kok udah boncos? Catat pemasukan, pengeluaran, budget &amp; tabungan, lihat ke mana uangmu pergi. Pasang di HP dari browser, tanpa Play Store." />
 <meta property="og:image" content="https://coincide.my.id/images/dashboard-gelap.webp" />
+<meta property="og:image:width" content="1440" />
+<meta property="og:image:height" content="876" />
+<meta property="og:image:alt" content="Dashboard Coincide: saldo, pemasukan, pengeluaran, dan tren bulanan" />
+<meta property="og:url" content="https://coincide.my.id/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Coincide" />
+<meta property="og:locale" content="id_ID" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<meta name="application-name" content="Coincide" />
+<meta name="author" content="NaJiB." />
 <meta name="theme-color" content="#0d2240" />
 <link rel="canonical" href="https://coincide.my.id/" />
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
@@ -740,9 +751,141 @@
       #cc-splash { cursor: pointer; -webkit-tap-highlight-color: transparent; }
       .cs-skip { margin: 0; font: 400 10.5px/1 "JetBrains Mono", ui-monospace, Consolas, monospace; letter-spacing: .14em; color: color-mix(in srgb, var(--cs-ink) 45%, transparent); opacity: 0; animation: cs-show .6s ease 1.6s forwards; }
       @media (prefers-reduced-motion: reduce) { .cs-skip { opacity: 1; animation: none; } }
+
+  /* ---------- tanya jawab (SEO: sama dengan FAQPage JSON-LD) ---------- */
+  .faq-list { display: grid; gap: 12px; max-width: 760px; margin: 0 auto; }
+  .faq-list details { padding: 16px 20px; }
+  .faq-list summary { cursor: pointer; list-style: none; font-weight: 700; padding-right: 26px; position: relative; }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
+  .faq-list summary::after { content: ""; position: absolute; right: 4px; top: 7px; width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .2s; }
+  .faq-list details[open] summary::after { transform: rotate(225deg); top: 11px; }
+  .faq-list p { margin-top: 10px; color: var(--text-2); }
 </style>
 <link rel="stylesheet" href="https://najib97.github.io/ui/najib.css" />
 <script src="https://najib97.github.io/ui/najib.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://coincide.my.id/#org",
+   "name": "Coincide",
+   "alternateName": "Dompetku",
+   "url": "https://coincide.my.id/",
+   "logo": "https://coincide.my.id/images/icon-512.png",
+   "sameAs": [
+    "https://najib97.github.io/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://coincide.my.id/#website",
+   "name": "Coincide",
+   "alternateName": [
+    "Dompetku",
+    "Coincide App"
+   ],
+   "url": "https://coincide.my.id/",
+   "inLanguage": "id-ID",
+   "publisher": {
+    "@id": "https://coincide.my.id/#org"
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://coincide.my.id/#app",
+   "name": "Coincide",
+   "alternateName": "Dompetku",
+   "description": "Coincide, dulu bernama Dompetku: aplikasi catatan keuangan pribadi di HP. Catat pemasukan, pengeluaran, budget, tabungan & split bill. Gratis 30 hari, tanpa Play Store.",
+   "url": "https://app.coincide.my.id/",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Android, iOS, Windows, macOS (lewat browser)",
+   "browserRequirements": "Chrome, Safari, atau Edge versi terbaru",
+   "inLanguage": "id-ID",
+   "image": "https://coincide.my.id/images/dashboard-gelap.webp",
+   "screenshot": "https://coincide.my.id/images/hp-dash.webp",
+   "softwareVersion": "2.11.0",
+   "publisher": {
+    "@id": "https://coincide.my.id/#org"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Trial 30 hari",
+     "price": "0",
+     "priceCurrency": "IDR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Bulanan",
+     "price": "15000",
+     "priceCurrency": "IDR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Tahunan",
+     "price": "99000",
+     "priceCurrency": "IDR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Sekali bayar",
+     "price": "149000",
+     "priceCurrency": "IDR"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://coincide.my.id/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Apakah Coincide sama dengan Dompetku?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ya. Dompetku berganti nama menjadi Coincide pada 30 November 2026. Akun, data, dan fiturnya tetap sama; alamat aplikasinya sekarang app.coincide.my.id. Coincide tidak terkait dengan layanan uang elektronik bernama serupa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apa itu Coincide?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Coincide adalah aplikasi catatan keuangan pribadi untuk mencatat pemasukan, pengeluaran, tabungan, budget bulanan, saldo rekening, hutang-piutang, dan split bill dari foto struk."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah Coincide gratis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Akun baru mendapat 30 hari gratis dengan semua fitur terbuka. Setelah itu mulai Rp 15.000 per bulan. Tidak ada potongan otomatis, dan datamu tetap aman walau tidak berlangganan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah perlu unduh dari Play Store atau App Store?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tidak. Coincide dipasang langsung dari browser (Chrome di Android, Safari di iPhone, Chrome atau Edge di PC) ke layar utama, lalu dibuka seperti aplikasi biasa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah data keuanganku aman?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Angka keuangan, keterangan transaksi, dan data rekening disimpan terenkripsi. Setiap akun hanya bisa melihat datanya sendiri, dan masuknya memakai akun Google."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -840,7 +983,7 @@
   <span class="orn hide-sm" style="bottom:-40px;left:40%;width:44px;--d:8s"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M20 3 V 37 M3 20 H 37"/><circle cx="20" cy="20" r="9"/></svg></span>
 
   <div>
-    <span class="eyebrow"><i class="pulse" aria-hidden="true"></i>Aplikasi di HP · <b>tanpa Play Store</b> · v2.10.1</span>
+    <span class="eyebrow"><i class="pulse" aria-hidden="true"></i>Aplikasi di HP · <b>tanpa Play Store</b> · v2.11.0</span>
     <h1><span class="w" style="--w:0">Uangmu</span> <span class="w" style="--w:1">tercatat,</span><br/>
       <span class="hand w" style="--w:2">langsung dari HP.<svg class="underline" viewBox="0 0 220 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" d="M3 9 C 40 3, 80 12, 120 7 S 190 3, 217 8"/></svg></span>
     </h1>
@@ -1038,8 +1181,8 @@
     <div class="card">
       <span class="label">Detail aplikasi</span>
       <dl>
-        <div><dt>Versi</dt><dd>2.10.1</dd></div>
-        <div><dt>Rilis</dt><dd>19 Nov 2026</dd></div>
+        <div><dt>Versi</dt><dd>2.11.0</dd></div>
+        <div><dt>Rilis</dt><dd>30 Nov 2026</dd></div>
         <div><dt>Platform</dt><dd>Android · iPhone · PC</dd></div>
         <div><dt>Masuk</dt><dd>Akun Google</dd></div>
         <div><dt>Developer</dt><dd>NaJiB. · Surabaya</dd></div>
@@ -1048,6 +1191,7 @@
     <div class="card rilis-card">
       <span class="label">Catatan rilis <small class="rilis-hint">ketuk versi untuk lihat detail</small></span>
       <ol class="log">
+        <li><details><summary><span class="v">2.11.0</span><b>Dompetku kini Coincide</b><small>30 Nov 2026</small><span class="chev" aria-hidden="true"></span></summary><ul><li>Nama baru, logo, ikon &amp; tampilan pembuka baru</li><li>Alamat baru: app.coincide.my.id. Semua data &amp; langganan sudah ada di sana, cukup masuk lagi dengan Google</li><li>Pindah dari alamat lama dipandu otomatis, transaksi yang belum terkirim dikirim dulu</li><li>Saat pemeliharaan, aplikasi yang sedang terbuka tetap bisa mencatat transaksi baru</li></ul></details></li>
         <li><details><summary><span class="v">2.10.1</span><b>Isi saldo, split bill &amp; iPhone lebih nyaman</b><small>19 Nov 2026</small><span class="chev" aria-hidden="true"></span></summary><ul><li>Isi saldo tercatat sebagai pemasukan &ldquo;Isi Saldo&rdquo;: saldo awal rekening baru &amp; saldo yang bertambah</li><li>Split bill tanpa QRIS: nomor rekening dari menu Saldo otomatis ikut terkirim di tagihan WhatsApp</li><li>Tagih piutang lewat WhatsApp lengkap dengan QRIS / nomor rekening, geser untuk hapus</li><li>Sub kategori belum ada? Tambah langsung dari form transaksi &amp; budget</li><li>Tur singkat untuk pengguna baru &amp; langkah awal yang lebih jelas</li><li>iPhone: tidak diminta login ulang setiap kali buka, plus panduan pasang ke Layar Utama</li><li>Tampilan pembuka baru saat aplikasi dibuka</li></ul></details></li>
         <li><details><summary><span class="v">2.10.0</span><b>Pilihan paket &amp; data selalu aman</b><small>17 Nov 2026</small><span class="chev" aria-hidden="true"></span></summary><ul><li>Bulanan <span data-harga>Rp 15.000</span>, Tahunan <span data-harga-tahun>Rp 99.000</span><span data-ada-selamanya>, atau Sekali bayar <span data-harga-selamanya>Rp 149.000</span> untuk <span data-kuota>30</span> pembeli pertama</span></li><li>Masa aktif habis tidak menghapus data, tinggal perpanjang untuk mencatat lagi</li><li>Perpanjang langganan tanpa perlu token baru</li></ul></details></li>
         <li><details><summary><span class="v">2.9</span><b>Coincide Pro</b><small>17 Nov 2026</small><span class="chev" aria-hidden="true"></span></summary><ul><li>Akun baru langsung trial <span data-trial>30</span> hari dengan semua fitur</li><li>Setelah itu <span data-harga>Rp 15.000</span>/bulan, aktif cukup dengan tempel token yang dikirim lewat WhatsApp</li><li>Masa aktif habis: data tetap aman, bisa dilihat &amp; di-export kapan saja</li></ul></details></li>
@@ -1142,6 +1286,20 @@
       </a></div>
       <p class="small">Mau lihat-lihat dulu? <a href="https://app.coincide.my.id/?demo" style="color:var(--chalk);border-bottom:1px dotted">Buka mode demo</a>, tanpa login, datanya tidak disimpan.</p>
     </div>
+  </div>
+</section>
+
+<section id="faq" class="wrap" aria-labelledby="faq-judul">
+  <div class="s-head reveal">
+    <span class="label">Tanya jawab</span>
+    <h2 id="faq-judul">Coincide, <span class="hand">dulu Dompetku.</span></h2>
+  </div>
+  <div class="faq-list reveal">
+    <details class="card"><summary>Apakah Coincide sama dengan Dompetku?</summary><p>Ya. Dompetku berganti nama menjadi Coincide pada 30 November 2026. Akun, data, dan fiturnya tetap sama; alamat aplikasinya sekarang app.coincide.my.id. Coincide tidak terkait dengan layanan uang elektronik bernama serupa.</p></details>
+    <details class="card"><summary>Apa itu Coincide?</summary><p>Coincide adalah aplikasi catatan keuangan pribadi untuk mencatat pemasukan, pengeluaran, tabungan, budget bulanan, saldo rekening, hutang-piutang, dan split bill dari foto struk.</p></details>
+    <details class="card"><summary>Apakah Coincide gratis?</summary><p>Akun baru mendapat 30 hari gratis dengan semua fitur terbuka. Setelah itu mulai Rp 15.000 per bulan. Tidak ada potongan otomatis, dan datamu tetap aman walau tidak berlangganan.</p></details>
+    <details class="card"><summary>Apakah perlu unduh dari Play Store atau App Store?</summary><p>Tidak. Coincide dipasang langsung dari browser (Chrome di Android, Safari di iPhone, Chrome atau Edge di PC) ke layar utama, lalu dibuka seperti aplikasi biasa.</p></details>
+    <details class="card"><summary>Apakah data keuanganku aman?</summary><p>Angka keuangan, keterangan transaksi, dan data rekening disimpan terenkripsi. Setiap akun hanya bisa melihat datanya sendiri, dan masuknya memakai akun Google.</p></details>
   </div>
 </section>
 
