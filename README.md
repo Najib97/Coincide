@@ -1,5 +1,5 @@
 # Coincide
 
-Landing page Coincide (sebelumnya Dompetku): https://coincide.my.id/
+Landing page Coincide: https://coincide.my.id/
 
 Aplikasi: https://app.coincide.my.id/
