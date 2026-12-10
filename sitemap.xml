@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://coincide.my.id/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://coincide.my.id/images/dashboard-gelap.webp</image:loc></image:image>
     <image:image><image:loc>https://coincide.my.id/images/hp-dash.webp</image:loc></image:image>
   </url>
@@ -29,5 +29,17 @@
     <loc>https://coincide.my.id/panduan/aplikasi-keuangan-tanpa-play-store/</loc>
     <lastmod>2026-12-07</lastmod>
     <image:image><image:loc>https://coincide.my.id/images/hp-dash.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://coincide.my.id/kebijakan-privasi/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://coincide.my.id/syarat-layanan/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
