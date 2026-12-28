@@ -110,14 +110,15 @@
   <li><a href="#lain-lain">Lain-lain</a></li>
 </ol></nav>
 
-<p>Berlaku sejak <strong>18 November 2026</strong> · sesuai UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).</p>
+<p>Berlaku sejak <strong>18 November 2026</strong> · diperbarui <strong>26 Desember 2026</strong> · sesuai UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).</p>
 <h2 id="pengendali-data">1. Pengendali data</h2>
 <p>Coincide dikelola oleh Najib (pengembang) sebagai pengendali data. Kontak: WhatsApp <a href="https://wa.me/6285183227077" target="_blank" rel="noopener">0851-8322-7077</a>.</p>
 <h2 id="data-yang-dikumpulkan">2. Data yang dikumpulkan</h2>
 <ul>
 <li><strong>Profil Google</strong>: nama, email, foto. Izin hanya <code>openid email profile</code>, jadi Coincide <strong>tidak</strong> bisa membuka Gmail, Drive, atau data Google lain.</li>
 <li><strong>Catatan keuanganmu</strong>: transaksi, budget, transaksi rutin, kategori, rekening (termasuk nomor &amp; nama pemilik bila kamu isi), dan QRIS milikmu bila disimpan.</li>
-<li><strong>Data langganan</strong>: masa aktif (trial/Pro) dan token yang kamu pakai. Bila kamu membeli Pro, admin mencatat nama &amp; nomor WhatsApp pembeli (terenkripsi) untuk keperluan transaksi.</li>
+<li><strong>Data langganan</strong>: masa aktif (trial/Pro), token yang kamu pakai, dan kuitansi. <strong>Nomor WhatsApp</strong> yang kamu pakai untuk mendaftar atau membayar lewat WhatsApp disimpan terenkripsi untuk urusan langganan, dan ikut terhapus bila akunmu dihapus.</li>
+<li><strong>Bukti bayar lewat WhatsApp</strong> dibaca otomatis (OCR) di server bot Coincide untuk mengambil nominal dan kode referensi, lalu diteruskan ke admin. Gambarnya tidak disimpan di database, hanya sidik digitalnya untuk mencegah pengiriman ganda. Persetujuan pembayaran selalu oleh admin.</li>
 <li><strong>Ulasan &amp; saran</strong> yang kamu kirim (bintang, review, saran). Ulasan hanya ditampilkan sebagai testimoni (nama depan saja) bila kamu mencentang izinnya, dan ikut ter-export bersama datamu.</li>
 <li><strong>Bukti persetujuan &amp; log akses</strong>: versi kebijakan yang disetujui, waktu, jenis perangkat, serta waktu login, export, dan perubahan privasi. Log tidak berisi nominal atau keterangan.</li>
 <li><strong>Foto struk</strong> (Split Bill) dibaca <strong>di perangkatmu</strong> dan tidak dikirim ke server.</li>
@@ -127,11 +128,11 @@
 <h2 id="tujuan-dan-dasar">3. Tujuan &amp; dasar</h2>
 <p>Untuk menjalankan fitur Coincide, menjaga keamanan akun, dan memenuhi kewajiban hukum, berdasarkan <strong>persetujuanmu</strong>. Analitik penggunaan di dalam aplikasi dan email promo <strong>mati secara bawaan</strong> dan hanya aktif bila kamu menyalakannya di <strong>Profil → Privasi &amp; data</strong>. Statistik kunjungan anonim di situs dan halaman login (lihat poin 2) dipakai untuk mengetahui berapa banyak orang yang berkunjung dan memperbaiki tampilan.</p>
 <h2 id="penyimpanan-dan-pihak-ketiga">4. Penyimpanan &amp; pihak ketiga</h2>
-<p><strong>Supabase</strong> (database &amp; login, server <strong>Singapura</strong>), <strong>Vercel</strong> (hosting), <strong>Google</strong> (login), <strong>Resend</strong> (email penting), dan <strong>Cloudflare</strong> (statistik kunjungan anonim tanpa cookie). Transfer ke luar negeri dilindungi enkripsi, pembatasan akses per akun, dan kontrak pemrosesan data. Data <strong>tidak dijual</strong> dan tidak dipakai untuk iklan.</p>
+<p><strong>Supabase</strong> (database &amp; login, server <strong>Singapura</strong>), <strong>Vercel</strong> (hosting), <strong>Google</strong> (login), <strong>Resend</strong> (email penting), <strong>Cloudflare</strong> (statistik kunjungan anonim tanpa cookie), dan <strong>WhatsApp</strong> (saluran pesan untuk pendaftaran &amp; pembayaran, lewat server bot yang dikelola pengembang). Transfer ke luar negeri dilindungi enkripsi, pembatasan akses per akun, dan kontrak pemrosesan data. Data <strong>tidak dijual</strong> dan tidak dipakai untuk iklan.</p>
 <h2 id="keamanan">5. Keamanan</h2>
 <p>Data terikat ke akunmu; admin pun tidak bisa membaca transaksi, budget, atau rekeningmu. <strong>Keterangan transaksi dienkripsi</strong>, kuncinya disimpan terpisah. Semua koneksi memakai HTTPS.</p>
 <h2 id="masa-simpan">6. Masa simpan</h2>
-<p>Data disimpan selama akun aktif. Bila <strong>masa aktif langganan habis</strong>, akun menjadi <strong>baca saja</strong>: data <strong>tidak dihapus</strong> dan tetap bisa kamu lihat, export, atau hapus sendiri, tetapi belum bisa mencatat sampai diperpanjang. Akun yang tidak login <strong>23 bulan</strong> diberi peringatan email, lalu dihapus otomatis pada <strong>24 bulan</strong> (paling cepat 30 hari setelah peringatan). Log akses disimpan <strong>90 hari</strong>, dan dianonimkan saat akun dihapus.</p>
+<p>Data disimpan selama akun aktif. Bila <strong>masa aktif langganan habis</strong>, akun menjadi <strong>baca saja</strong>: data <strong>tidak dihapus</strong> dan tetap bisa kamu lihat, export, atau hapus sendiri, tetapi belum bisa mencatat sampai diperpanjang. Akun yang tidak login <strong>23 bulan</strong> diberi peringatan email, lalu dihapus otomatis pada <strong>24 bulan</strong> (paling cepat 30 hari setelah peringatan). Log akses disimpan <strong>90 hari</strong>, dan dianonimkan saat akun dihapus. Catatan permintaan perpanjangan lewat WhatsApp dihapus <strong>90 hari</strong> setelah diputuskan (kuitansi tetap disimpan). Permintaan yang tidak diputuskan dalam <strong>14 hari</strong> kedaluwarsa.</p>
 <h2 id="hakmu">7. Hakmu</h2>
 <p>Di <strong>Profil → Privasi &amp; data</strong> kamu bisa mengunduh semua data (JSON/CSV), menarik persetujuan, mengatur persetujuan tambahan, dan <strong>menghapus akun</strong> permanen. Data bisa diperbaiki lewat menu masing-masing. Permintaan lain ditanggapi paling lambat <strong>3 × 24 jam</strong> lewat kontak di atas.</p>
 <h2 id="lain-lain">8. Lain-lain</h2>
